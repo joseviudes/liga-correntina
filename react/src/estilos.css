@@ -1,1 +1,6 @@
 body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+
+.tarjeta-partido { border: 1px solid #ccc; border-radius: 0.5rem; padding: 0.75rem 1rem; margin: 0.75rem 0; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); }
+.tarjeta-partido p { margin: 0 0 0.5rem; color: #555; }
+.tarjeta-partido ul { list-style: none; margin: 0; padding: 0; }
+.tarjeta-partido li { padding: 0.25rem 0; }

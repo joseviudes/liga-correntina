@@ -10,3 +10,9 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Tarjeta de partido (implementada)
+
+`TarjetaPartido` muestra cada partido en una tarjeta: fecha, equipos y marcador. El ganador va en negrita con "Ganó"; si empatan dice "Empate" y si no se jugó, "Por jugar". `App.tsx` las lista debajo de los equipos.
+
+Probar: `npm test`, `npm run e2e` o `npm run dev`. Spec en `specs/tarjeta-partido/`.

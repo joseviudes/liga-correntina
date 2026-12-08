@@ -37,6 +37,7 @@ e2e/            servidor levantado de verdad
 - Error: `{ "error": "mensaje en español" }`.
 - Se valida el body y los parámetros antes de usarlos.
 - Handler: máximo 15 líneas.
+- Los status HTTP van en constantes `ESTADO_*`, nunca números sueltos.
 
 ## TypeScript
 

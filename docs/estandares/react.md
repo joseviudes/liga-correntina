@@ -36,6 +36,7 @@ src/
 
 - Componente: máximo 60 líneas de JSX + lógica.
 - Props: máximo 5. Más → agrupar en un objeto tipado.
+- Los textos visibles al usuario van en constantes `TEXTO_*`, no sueltos en el JSX.
 
 ## TypeScript
 

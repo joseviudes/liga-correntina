@@ -24,3 +24,9 @@ Los datos se guardan en memoria.
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev` (puerto 3000)
+
+## Implementado
+
+- `POST /partidos`: carga un resultado (`fecha`, `local`, `visitante`, `golesLocal`, `golesVisitante`). Devuelve `201` con el `id` nuevo, o `400` con `{ "error" }` si hay equipo inexistente, mismo equipo, goles que no sean enteros >= 0 o fecha que no sea entero >= 1.
+- `GET /equipos/{id}/partidos`: partidos del equipo (local o visitante) ordenados por fecha. `404` si el equipo no existe.
+- Probar: `npm test`, `npm run e2e`, o `npm run dev` y usar `curl`. Spec en `specs/resultados-partidos/`.
